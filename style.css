@@ -238,9 +238,9 @@ footer{background:var(--foot);padding-bottom:78px}
 .t9 h1 span{color:inherit}
 .t9 .front h2{font-weight:700;letter-spacing:-.045em;margin:22px 0 0}
 .t9 .actions{margin-top:24px}
-.claw{position:absolute;top:0;right:-7.15%;width:61%;height:100%;mix-blend-mode:multiply}
-.claw img{width:100%;height:96%;object-fit:contain;object-position:right top;filter:contrast(1.14)}
-.claw span{position:absolute;bottom:6%;right:12%;color:#111}
+
+
+
 .warning{border-top:2px solid #111;padding:13px 0;position:relative;z-index:1}
 .warning i{background:repeating-linear-gradient(-55deg,#111 0 4px,transparent 4px 8px);height:13px;flex:1}
 .t9 .block h2,.t9 footer h2{font:400 clamp(35px,3.6vw,56px)/1 var(--narrow);letter-spacing:0;text-transform:uppercase}
@@ -253,9 +253,32 @@ footer{background:var(--foot);padding-bottom:78px}
 .t9 .cover:hover img{filter:none}
 .t9 .play{background:var(--accent)}
 .t9 dialog .media-nav button[aria-pressed=true]{background:var(--accent)}
-@media(min-width:1700px){.t9 .claw{right:0}}
+
 @media(max-width:1100px){.wrap{width:89%}}
-@media(max-width:900px){.t9 .bar,.t9 .resume{font-size:12px}.t9 .warning .mic{font-size:10px}.t9 .claw{right:-6%;width:60%}}
-@media(max-width:720px){.wrap{width:88%}.t9 .bar{height:64px;font-size:13px}.mic{font-size:10px}.lede .mic{margin-bottom:19px}.t9 nav{background:var(--accent)}.t9 .factory{padding:35px 0 64vw}.t9 h1{font-size:22vw}.t9 .front h2{font-size:clamp(16px,4.8vw,23px)}.t9 .actions{gap:18px}.t9 .primary{font-size:12px}.t9 .claw{width:86%;height:auto;top:auto;bottom:0;right:-7%}.t9 .claw img{height:auto;display:block}.t9 .claw span{display:none}.t9 .warning .mic{font-size:8px;gap:8px}.warning .wrap>span:last-child,.warning i:nth-child(4){display:none}.t9 .block h2{font-size:32px}}
+@media(max-width:900px){.t9 .bar,.t9 .resume{font-size:12px}.t9 .warning .mic{font-size:10px}}
+@media(max-width:720px){.wrap{width:88%}.t9 .bar{height:64px;font-size:13px}.mic{font-size:10px}.lede .mic{margin-bottom:19px}.t9 nav{background:var(--accent)}.t9 .factory{padding:35px 0 64vw}.t9 h1{font-size:22vw}.t9 .front h2{font-size:clamp(16px,4.8vw,23px)}.t9 .actions{gap:18px}.t9 .primary{font-size:12px}.t9 .warning .mic{font-size:8px;gap:8px}.warning .wrap>span:last-child,.warning i:nth-child(4){display:none}.t9 .block h2{font-size:32px}}
 @media(max-width:375px){.t9 .actions{gap:11px}.t9 .primary{font-size:11px;padding-inline:10px}}
 .t9 .front a:focus-visible,.t9 header :focus-visible{outline:3px solid #101110;outline-offset:4px}.t9 .play:hover{color:#111;filter:brightness(.92)}
+
+.project-actions,.more{display:flex;align-items:center;gap:10px}
+.project-actions{margin-top:18px;flex-wrap:wrap;justify-content:space-between}
+.more{font:600 14px var(--display);width:fit-content}
+.more .ic{height:15px;width:15px}
+.more:hover,.more:focus-visible{color:var(--accent)}
+.project-actions .repo,.list .project-actions{margin:0}
+.project-meta{display:flex;flex-wrap:wrap;gap:4px 15px;margin-top:21px;font:500 12px/1.55 var(--mono);color:var(--muted)}
+.project-meta span:first-child{color:var(--accent)}
+.detail h3{margin:10px 0 12px;font-size:18px;line-height:1.3}
+.detail p{line-height:1.58}
+.repos{display:flex;flex-wrap:wrap;gap:8px 20px}.detail .repos .repo{font-size:14px;margin:8px 0 0}.media-nav button{font-size:13px;padding:7px 10px}.list .project-actions .repo{margin-top:0}.t9 .card-copy h3 button{letter-spacing:-.045em}
+.detail .ref .ic{min-width:14px}
+.t9 dialog .media-nav button[aria-pressed=true]{color:#111}
+.gallery,.detail{min-width:0}
+.media:has(video){aspect-ratio:16/9}
+.t9 .card-copy h3 button{gap:6px}
+.t9 .card-copy h3 .ic{flex-shrink:0}
+.t9 .card-copy .field{letter-spacing:.035em}
+.t9 .job h3{font-size:clamp(21px,1.7vw,26px);text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
+.job .mono{white-space:nowrap}
+@media(max-width:970px){.list .card-end{flex-wrap:wrap}.t9 .card-copy h3{font-size:21px}}
+@media(max-width:720px){.list .project-actions{margin-top:10px}.t9 .projects:not(.list) h3{font-size:24px}.more{font-size:13px}.project-meta{margin-top:16px}.detail p{font-size:15px}.t9 .job .mono{font-size:11px}}

@@ -8,8 +8,29 @@ const number = n => String(n + 1).padStart(2, '0')
 const dialog = $('#case')
 const cards = $('#cards')
 const tags = p => '<div class="tags">' + p.tags.map(x=>'<span>'+x+'</span>').join('')+'</div>'
+function officialPage(p) {
+  if(!p.profile)return ''
+  return '<a class="profile-link" target="_blank" rel="noopener noreferrer" href="'+p.profile+'">'+t(['The Forge profile','The Forge 项目页'])+icon('arrow')+'</a>'
+}
+function roleLine(p){
+  if(!p.funding)return ''
+  return '<div class="lead-role">'+t(p.org)+'</div>'
+}
+function investment(p){
+  if(!p.funding)return ''
+  return '<div class="funding"><strong>'+t(p.funding)+'</strong><span>'+t(p.fundingLabel)+'</span></div>'
+}
+
 function repo(p) {
+  if (!p.repo) return ''
+
   return `<a class="repo" target="_blank" rel="noopener" href="${p.repo}" aria-label="${t(p.name)} · GitHub">${icon('github')} GitHub ${icon('arrow')}</a>`
+}
+function detailsControl(p) {
+  const label=t(['Project details','项目详情'])
+  const attrs=`class="more" aria-label="${t(p.name)} · ${label}" aria-haspopup="dialog"`
+  const content=`${label} ${icon('arrow')}`
+  return `<a ${attrs} href="#${p.id}">${content}</a>`
 }
 function render() {
   document.documentElement.lang = cn ? 'zh-CN' : 'en'
@@ -33,8 +54,10 @@ function render() {
       <div class="card-copy">
         <div class="field mono"><span>${number(i)} /</span> ${t(p.field)}${cover.concept?'<small>'+t(['AI concept','AI 概念图'])+'</small>':''}</div>
         <h3><button data-media="0">${t(p.name)} ${icon('arrow')}</button></h3>
-        <p>${t(p.summary)}</p>
-        <div class="card-end">${tags(p)} ${repo(p)}</div>
+        ${roleLine(p)}<p>${t(p.summary)}</p>${investment(p)}
+        <div class="card-end">${tags(p)}
+          <div class="project-actions">${detailsControl(p)}${repo(p)}${officialPage(p)}</div>
+        </div>
       </div>
     </article>`
   }).join('')
@@ -65,23 +88,27 @@ function media(p,index,play) {
   } else item.alt=t(m.caption)
   item.src=m.src
   item.addEventListener('error',()=>{
-    if(item.isConnected) stage.textContent=t(['Media unavailable. Please check the project repository.', '素材暂时无法加载，请查看项目仓库。'])
+    if(item.isConnected) stage.textContent=t(['Media unavailable. Please reload this page.', '素材暂时无法加载，请刷新页面。'])
   })
   stage.append(item)
   $('.caption',dialog).textContent=t(m.caption)
   if(play && m.type==='video') item.play().catch(()=>{})
 }
 function openProject(i,index) {
+  if (dialog.open) return
+
   const p=projects[i]
+  dialog.dataset.project=p.id
   $('#case-label').textContent=number(i)+' / '+t(p.field)
   $('.case-body').innerHTML=`<div class="gallery">
       <div class="media"></div>
-      <div class="media-nav">${p.media.map((m,j)=>`<button data-index="${j}">${icon(m.type==='video'?'play':'photo')}${m.type==='video'?t(['Video','视频']):t(['Image','图片'])} ${p.media.filter(x=>x.type===m.type).length>1?p.media.slice(0,j+1).filter(x=>x.type===m.type).length:''}</button>`).join('')}</div>
+      <div class="media-nav">${p.media.map((m,j)=>`<button data-index="${j}">${icon(m.type==='video'?'play':'photo')}${m.label?t(m.label):t(m.type==='video'?['Video','视频']:['Image','图片'])}</button>`).join('')}</div>
       <p class="caption" aria-live="polite"></p>
     </div>
     <div class="detail"><h2 id="case-title">${t(p.name)}</h2>${tags(p)}
-      <h3>${t(p.focus)}</h3>${p.details.map(d=>'<p>'+t(d)+'</p>').join('')}
-      ${repo(p)}
+      <div class="project-meta"><span>${t(p.org)}</span><span>${t(p.dates)}</span></div><h3>${t(p.focus)}</h3>${p.details.map(d=>'<p>'+t(d)+'</p>').join('')}
+      ${investment(p)}${officialPage(p)}
+      ${p.repo ? `<div class="repos"><a class="repo" target="_blank" rel="noopener" href="${p.repo}">${icon('github')} ${p.eyeRepo ? t(['Robotic arm','机械臂系统']) : 'GitHub'} ${icon('arrow')}</a>${p.eyeRepo ? `<a class="repo" target="_blank" rel="noopener" href="${p.eyeRepo}">${icon('github')} ${t(['Eye tracking','眼动追踪模块'])} ${icon('arrow')}</a>` : ''}</div>` : ''}
     </div>`
   all('.media-nav button',dialog).forEach((b,j)=>b.addEventListener('click',()=>media(p,j,true)))
   dialog.showModal()
@@ -97,7 +124,13 @@ dialog.addEventListener('click',e=>{
   const rect=dialog.getBoundingClientRect()
   if(e.target===dialog && (e.clientX<rect.left||e.clientX>rect.right||e.clientY<rect.top||e.clientY>rect.bottom)) dialog.close()
 })
-dialog.addEventListener('close',()=>$('.case-body',dialog).replaceChildren())
+dialog.addEventListener('close',()=>{
+  $('.case-body',dialog).replaceChildren()
+  if (projects.some(p=>location.hash==='#'+p.id)) {
+    try {history.replaceState(null,'','#projects')}catch {}
+    document.querySelector('#projects').scrollIntoView({block:'start',behavior:'instant'})
+  }
+})
 all('[data-view]').forEach(b=>b.onclick=()=>{
   cards.classList.toggle('list',b.dataset.view==='list')
   all('[data-view]').forEach(el=>el.setAttribute('aria-pressed',el===b))
@@ -138,3 +171,13 @@ $('#language').onclick=()=>{
 }
 try{cn=localStorage.getItem('estelle-language')==='zh'}catch{}
 render()
+
+// Direct links to individual case studies, e.g. /#medt.
+function showLinkedProject(){
+  const i=projects.findIndex(p=>location.hash==='#'+p.id)
+  if (i===-1){ if(dialog.open) dialog.close();return }
+  $('#projects').scrollIntoView({behavior:'instant',block:'start'})
+  if (!dialog.open) openProject(i,0)
+}
+window.addEventListener('hashchange',showLinkedProject)
+showLinkedProject()

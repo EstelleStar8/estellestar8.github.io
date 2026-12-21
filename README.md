@@ -2,7 +2,7 @@
 
 [View my portfolio](https://estellestar8.github.io/)
 
-A bilingual portfolio of mechatronics projects, including a cable-driven soft gripper, eye-tracking glasses and a wearable knee sensor. Each project links to its source repository. Project illustrations are labeled AI concept renders. The videos explain the mechanisms through animation.
+A bilingual portfolio featuring [LawEz](https://estellestar8.github.io/#lawez), a gaze-guided robotic arm with a spiral soft gripper, and McMaster MedT’s vision-to-touch glasses. LawEz links to [The Forge at McMaster University](https://theforge.mcmaster.ca/startups/lawez/). The robotic arm links to its gripper and eye-tracking repositories. The videos illustrate how each system works.
 
 ## Updating the site
 

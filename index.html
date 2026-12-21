@@ -1,19 +1,21 @@
 <!doctype html>
-<html lang="en" class="t9">
+<html lang="en" class="t9" data-color="08" style="--field:#471827;--fgHero:#ffead9;--fill:#f2c9a0;--onFill:#441124;--wire:#f4c59a;--accent:#f6bea4;--haze:#81374a;--dot:#f4c59a">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#ffee0b">
+  <meta name="theme-color" content="#471827">
   <link rel="canonical" href="https://estellestar8.github.io/">
   <meta property="og:title" content="Estelle Sun — Robotics &amp; Embedded Systems">
-  <meta property="og:description" content="Explore my work on a spiral soft gripper, eye-tracking glasses and wearable motion sensing.">
+  <meta property="og:description" content="Explore LawEz, a gaze-guided robotic arm and McMaster MedT’s vision-to-touch glasses.">
   <meta property="og:type" content="website">
   <title>Estelle Sun — Robotics &amp; Embedded Systems</title>
-  <meta name="description" content="Estelle Sun, a Mechatronics Engineering student at McMaster University. Selected projects in soft robotics, gaze tracking and wearable sensing, with experience in firmware and motion control.">
-  <link rel="icon" href="mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
-  <script defer src="projects.js"></script>
-  <script defer src="site.js"></script>
+  <meta name="description" content="Estelle Sun studies mechatronics engineering at McMaster University. Explore her work on LawEz, gaze-guided grasping and visual encoding for tactile feedback.">
+  <link rel="icon" href="mark.svg?v=519559ea97" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=f4db991daa">
+  <link rel="stylesheet" href="burgundy.css?v=0140c7c66c">
+  <script defer src="projects.js?v=3e1118929b"></script>
+  <script defer src="site.js?v=0b8af2d12a"></script>
+  <script defer src="motion.js?v=7e28b1b4b6"></script>
 </head>
 <body id="top">
   <svg xmlns="http://www.w3.org/2000/svg" class="sprites" aria-hidden="true">
@@ -43,13 +45,13 @@
       </nav>
       <div class="tools">
         <button id="language" type="button" aria-label="Switch language / 切换语言"><span lang="en">EN</span><i>/</i><span lang="zh-CN">中</span></button>
-        <a class="resume" download="Estelle-Sun-Resume.pdf" href="Estelle-Sun-Resume.pdf"><span data-zh="英文简历">Resume</span><svg class="ic"><use href="#i-download"/></svg></a>
+        <a class="resume" download="Estelle-Sun-Resume.pdf" href="Estelle-Sun-Resume.pdf?v=cb188cceb3"><span data-zh="英文简历">Resume</span><svg class="ic"><use href="#i-download"/></svg></a>
         <button type="button" class="menu" aria-controls="navigation" aria-label="Menu / 导航" aria-expanded="false"><svg class="ic"><use href="#i-menu"/></svg></button>
       </div>
     </div>
   </header>
   <main>
-<section class="front" id="catalog"><div class="wrap factory">
+<section class="front" id="catalog"><div class="stage09"><div class="artfield"><canvas aria-hidden="true"></canvas><img class="specimen" fetchpriority="high" src="gripper.webp" width="1536" height="1024" alt="Spiral soft gripper concept with a segmented flexible finger and a tension cable" data-alt="螺旋柔性夹爪概念图，展示分段柔性手指和拉索"></div><div class="wrap factory">
 <div class="lede"><div class="mic codebar"><i></i> ES — MECH / 26</div>
 <h1>ESTELLE<br>SUN<span>.</span></h1><h2><span data-zh="机器人与嵌入式系统">Robotics &amp; Embedded Systems</span></h2>
 <div class="actions">
@@ -59,7 +61,7 @@
               <a href="https://www.linkedin.com/in/estelle-sun-mcmaster-engineering/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg class="ic"><use href="#i-linkedin"/></svg></a>
               <a href="mailto:sunestelle6@gmail.com" aria-label="Email" title="sunestelle6@gmail.com"><svg class="ic"><use href="#i-mail"/></svg></a>
             </div>
-          </div></div><div class="claw"><img src="claw.webp" alt="Halftone mechanical gripper illustration"><span class="mic">FIG. 09 &nbsp; / &nbsp; GRIPPER</span></div></div>
+          </div></div><span class="plate-label"><em></em><i>FIG. 02</i><b></b><span data-zh="螺旋柔性夹爪">Spiral soft gripper</span><button type="button" id="motion" aria-label="Pause background animation / 暂停背景动效"><svg class="ic" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button></span></div></div>
 <div class="warning"><div class="wrap mic"><span><span data-zh="机电工程">Mechatronics Engineering</span></span><i></i><span><span data-zh="麦克马斯特大学">McMaster University</span></span><i></i><span><span data-zh="正在寻找实习机会">Open to internships</span></span></div></div></section>
     <section id="projects" class="wrap block">
       <div class="section-head">
@@ -70,22 +72,22 @@
         </div>
       </div>
       <div id="cards" class="projects"></div>
-      <noscript><a href="https://github.com/EstelleStar8/Gaze-Guided-Spiral-Soft-Robotic-Grasping-System">Spiral Soft Gripper</a> · <a href="https://github.com/EstelleStar8/EyeTracking-Glass-Team-Capstone2026">Eye-Tracking Glasses</a> · <a href="https://github.com/EstelleStar8/AI_Hackathon_Challengers">QuietStep</a></noscript>
+      <noscript><p>LawEz · Gaze-Guided Robotic Arm · McMaster MedT Vision-to-Touch Glasses</p><a href="Estelle-Sun-Resume.pdf?v=cb188cceb3">Download my résumé (PDF)</a></noscript>
     </section>
     <section id="experience" class="wrap block split">
-      <h2 data-zh="工作与团队经历">Experience</h2>
+      <h2 data-zh="个人经历">Experience</h2>
       <div id="history"></div>
     </section>
     <section id="about" class="wrap block split">
       <h2 data-zh="关于我">About</h2>
       <div class="about">
         <h3 data-zh="麦克马斯特大学">McMaster University</h3>
-        <p class="degree" data-zh="机电工程学士（带薪实习项目） · 院长荣誉榜">B.Eng. Mechatronics Engineering (Co-op) · Dean’s Honour List</p>
-        <p data-zh="我喜欢在实验台上寻找答案。在 RoboMaster 战队，一次看似随机的电机掉线让我把示波器接上了 CAN 总线。波形上的反射指向了问题所在。在总线两端各接入 120 Ω 终端电阻后，所有电机节点恢复了稳定通信。">I like debugging at the bench. On our RoboMaster robot, motor nodes kept dropping off the CAN bus. I connected an oscilloscope, spotted signal reflections, and restored reliable communication with a 120 Ω terminator at each end.</p>
+        <p class="degree" data-zh="机电工程学士在读 · 院长荣誉榜 · 预计 2028 年 5 月毕业">B.Eng. Mechatronics Engineering · Dean’s Honour List · Expected May 2028</p>
+        <p data-zh="我在 LawEz 开发了核验判例引文的 AI 智能体。在毕业设计里，眼动追踪眼镜帮助机械臂判断使用者想抓取哪个物体。在 MedT，我研究如何让人通过触觉感知相机拍到的场景。现在，我在探索无人机搭载的软体机械臂如何抓取物体。">At LawEz, I built an AI agent that checks legal citations. In my capstone, eye-tracking glasses help a robotic arm pick up the object a user looks at. At MedT, I worked on a different question. How can we translate what a camera sees into something a person can feel? I now study how soft robotic arms can grasp objects from a drone.</p>
         <dl>
-          <div><dt data-zh="嵌入式">Embedded</dt><dd>C/C++, STM32, GD32, FreeRTOS, CAN, UART, SPI, I²C</dd></div>
-          <div><dt data-zh="控制与感知">Control &amp; sensing</dt><dd data-zh="电机控制、PID、IMU 融合、Python、MATLAB、OpenCV">Motor control, PID, IMU fusion, Python, MATLAB, OpenCV</dd></div>
-          <div><dt data-zh="原型与调试">Prototyping</dt><dd data-zh="Inventor、3D 打印、示波器、逻辑分析仪、J-Link">Inventor, 3D printing, oscilloscope, logic analyzer, J-Link</dd></div>
+          <div><dt data-zh="嵌入式与控制">Embedded &amp; control</dt><dd>C/C++, STM32, CAN, PID, ROS 2, MATLAB, Raspberry Pi</dd></div>
+          <div><dt data-zh="感知与人工智能">Perception &amp; AI</dt><dd>Python, OpenCV, MediaPipe, YOLOv8, PyTorch, LangGraph</dd></div>
+          <div><dt data-zh="原型与测试">Prototyping</dt><dd data-zh="Autodesk Inventor、SolidWorks、3D 打印、示波器、波形发生器">Autodesk Inventor, SolidWorks, 3D printing, oscilloscope, waveform generator</dd></div>
         </dl>
       </div>
     </section>
