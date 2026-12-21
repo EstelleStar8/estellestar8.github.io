@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en" class="t9">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffee0b">
+  <link rel="canonical" href="https://estellestar8.github.io/">
+  <meta property="og:title" content="Estelle Sun — Robotics &amp; Embedded Systems">
+  <meta property="og:description" content="Explore my work on a spiral soft gripper, eye-tracking glasses and wearable motion sensing.">
+  <meta property="og:type" content="website">
+  <title>Estelle Sun — Robotics &amp; Embedded Systems</title>
+  <meta name="description" content="Estelle Sun, a Mechatronics Engineering student at McMaster University. Selected projects in soft robotics, gaze tracking and wearable sensing, with experience in firmware and motion control.">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="projects.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprites" aria-hidden="true">
+    <symbol id="i-github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .75A11.5 11.5 0 0 0 8.36 23.16c.57.1.78-.25.78-.55v-2.15c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.16 1.18a11 11 0 0 1 5.76 0c2.19-1.49 3.15-1.18 3.15-1.18.64 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.68 5.38-5.24 5.67.42.36.78 1.06.78 2.13v3.17c0 .3.21.66.79.55A11.5 11.5 0 0 0 12 .75Z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.4 1h17.2A2.4 2.4 0 0 1 23 3.4v17.2a2.4 2.4 0 0 1-2.4 2.4H3.4A2.4 2.4 0 0 1 1 20.6V3.4A2.4 2.4 0 0 1 3.4 1ZM4.25 9h3.24v10.5H4.25zM5.87 3.85a1.88 1.88 0 1 0 0 3.76 1.88 1.88 0 0 0 0-3.76ZM9.65 9h3.12v1.43h.05a3.4 3.4 0 0 1 3.1-1.7c3.33 0 3.95 2.2 3.95 5.05v5.72h-3.25v-5.06c0-1.21-.02-2.76-1.69-2.76-1.7 0-1.95 1.32-1.95 2.67v5.15H9.65z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v17M5 13l7 7 7-7"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6.5 4.8a1 1 0 0 1 1.56-.86l12 7.21a1.02 1.02 0 0 1 0 1.72l-12 7.2a1 1 0 0 1-1.56-.88Z"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M2 7h20M2 17h20"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16H3V3h13v1"/></symbol>
+    <symbol id="i-photo" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="2"/><circle cx="8" cy="9" r="2"/><path d="m4 20 6-6 3 3 4-5 5 6"/></symbol>
+  </svg>
+  <a class="skip" href="#projects" data-zh="跳到项目">Skip to projects</a>
+  <header>
+    <div class="wrap bar">
+      <a href="#top" class="logo" aria-label="Estelle Sun">ES <i>✦</i></a>
+      <nav id="navigation">
+        <a href="#projects" data-zh="项目">Projects</a>
+        <a href="#experience" data-zh="经历">Experience</a>
+        <a href="#about" data-zh="关于我">About</a>
+        <a href="#contact" data-zh="联系">Contact</a>
+      </nav>
+      <div class="tools">
+        <button id="language" type="button" aria-label="Switch language / 切换语言"><span lang="en">EN</span><i>/</i><span lang="zh-CN">中</span></button>
+        <a class="resume" download="Estelle-Sun-Resume.pdf" href="Estelle-Sun-Resume.pdf"><span data-zh="英文简历">Resume</span><svg class="ic"><use href="#i-download"/></svg></a>
+        <button type="button" class="menu" aria-controls="navigation" aria-label="Menu / 导航" aria-expanded="false"><svg class="ic"><use href="#i-menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main>
+<section class="front" id="catalog"><div class="wrap factory">
+<div class="lede"><div class="mic codebar"><i></i> ES — MECH / 26</div>
+<h1>ESTELLE<br>SUN<span>.</span></h1><h2><span data-zh="机器人与嵌入式系统">Robotics &amp; Embedded Systems</span></h2>
+<div class="actions">
+            <a href="#projects" class="primary"><span data-zh="查看项目">View projects</span><svg class="ic"><use href="#i-down"/></svg></a>
+            <div class="socials">
+              <a href="https://github.com/EstelleStar8" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg class="ic"><use href="#i-github"/></svg></a>
+              <a href="https://www.linkedin.com/in/estelle-sun-mcmaster-engineering/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg class="ic"><use href="#i-linkedin"/></svg></a>
+              <a href="mailto:sunestelle6@gmail.com" aria-label="Email" title="sunestelle6@gmail.com"><svg class="ic"><use href="#i-mail"/></svg></a>
+            </div>
+          </div></div><div class="claw"><img src="claw.webp" alt="Halftone mechanical gripper illustration"><span class="mic">FIG. 09 &nbsp; / &nbsp; GRIPPER</span></div></div>
+<div class="warning"><div class="wrap mic"><span><span data-zh="机电工程">Mechatronics Engineering</span></span><i></i><span><span data-zh="麦克马斯特大学">McMaster University</span></span><i></i><span><span data-zh="正在寻找实习机会">Open to internships</span></span></div></div></section>
+    <section id="projects" class="wrap block">
+      <div class="section-head">
+        <h2 data-zh="精选项目">PROJECTS</h2>
+        <div class="view">
+          <button aria-label="Grid view / 网格视图" aria-pressed="true" data-view="grid"><svg class="ic"><use href="#i-grid"/></svg></button>
+          <button aria-label="List view / 列表视图" aria-pressed="false" data-view="list"><svg class="ic"><use href="#i-list"/></svg></button>
+        </div>
+      </div>
+      <div id="cards" class="projects"></div>
+      <noscript><a href="https://github.com/EstelleStar8/Gaze-Guided-Spiral-Soft-Robotic-Grasping-System">Spiral Soft Gripper</a> · <a href="https://github.com/EstelleStar8/EyeTracking-Glass-Team-Capstone2026">Eye-Tracking Glasses</a> · <a href="https://github.com/EstelleStar8/AI_Hackathon_Challengers">QuietStep</a></noscript>
+    </section>
+    <section id="experience" class="wrap block split">
+      <h2 data-zh="工作与团队经历">Experience</h2>
+      <div id="history"></div>
+    </section>
+    <section id="about" class="wrap block split">
+      <h2 data-zh="关于我">About</h2>
+      <div class="about">
+        <h3 data-zh="麦克马斯特大学">McMaster University</h3>
+        <p class="degree" data-zh="机电工程学士（带薪实习项目） · 院长荣誉榜">B.Eng. Mechatronics Engineering (Co-op) · Dean’s Honour List</p>
+        <p data-zh="我喜欢在实验台上寻找答案。在 RoboMaster 战队，一次看似随机的电机掉线让我把示波器接上了 CAN 总线。波形上的反射指向了问题所在。在总线两端各接入 120 Ω 终端电阻后，所有电机节点恢复了稳定通信。">I like debugging at the bench. On our RoboMaster robot, motor nodes kept dropping off the CAN bus. I connected an oscilloscope, spotted signal reflections, and restored reliable communication with a 120 Ω terminator at each end.</p>
+        <dl>
+          <div><dt data-zh="嵌入式">Embedded</dt><dd>C/C++, STM32, GD32, FreeRTOS, CAN, UART, SPI, I²C</dd></div>
+          <div><dt data-zh="控制与感知">Control &amp; sensing</dt><dd data-zh="电机控制、PID、IMU 融合、Python、MATLAB、OpenCV">Motor control, PID, IMU fusion, Python, MATLAB, OpenCV</dd></div>
+          <div><dt data-zh="原型与调试">Prototyping</dt><dd data-zh="Inventor、3D 打印、示波器、逻辑分析仪、J-Link">Inventor, 3D printing, oscilloscope, logic analyzer, J-Link</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="wrap">
+      <h2 data-zh="联系我">Get in touch</h2>
+      <div class="email"><a href="mailto:sunestelle6@gmail.com">sunestelle6@gmail.com</a><button id="copy" aria-label="Copy email / 复制邮箱"><svg class="ic"><use href="#i-copy"/></svg></button></div>
+      <div class="footrow">
+        <a href="https://github.com/EstelleStar8" target="_blank" rel="noopener">GitHub <svg class="ic"><use href="#i-arrow"/></svg></a>
+        <a href="https://www.linkedin.com/in/estelle-sun-mcmaster-engineering/" target="_blank" rel="noopener">LinkedIn <svg class="ic"><use href="#i-arrow"/></svg></a>
+        <a href="#top"><span data-zh="回到顶部">Back to top</span><svg class="ic"><use href="#i-down"/></svg></a>
+      </div>
+    </div>
+    <div role="status" id="notice"></div>
+  </footer>
+  <dialog id="case" aria-labelledby="case-title">
+    <div class="dialog-bar"><span class="mono" id="case-label"></span><button type="button" id="dismiss" aria-label="Close / 关闭"><svg class="ic"><use href="#i-close"/></svg></button></div>
+    <div class="case-body"></div>
+  </dialog>
+</body>
+</html>
